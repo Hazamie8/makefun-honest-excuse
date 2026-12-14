@@ -1,1 +1,1 @@
-print("I saw the reminder, chose five more minutes, and then lost an argument with my own snooze button.")
+print("Sorry it's late: I kept calling it 'almost done' because admitting it wasn't felt like starting over.")
